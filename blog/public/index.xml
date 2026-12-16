@@ -6,8 +6,16 @@
     <description>Recent content on 200sc.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026 07:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 -0600</lastBuildDate>
     <atom:link href="http://200sc.dev/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The value of passion</title>
+      <link>http://200sc.dev/posts/ai-dec-2026/</link>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 -0600</pubDate>
+      <guid>http://200sc.dev/posts/ai-dec-2026/</guid>
+      <description>&lt;h2 id=&#34;the-value-of-passion&#34;&gt;The value of passion&lt;/h2&gt;
+&lt;p&gt;LLMs grant us the ability to do things we’ve always wanted to do. If you always wanted to write an album but you never had the time to do it, then an ad for Suno, offering to turn your ideas into songs instantly, sounds perfect. You can describe the lyrics, say it should sound like The Strokes, and after a brief time you’ll have your dream song. When you share your new song with friends, one of them might ask: “Is this AI?”.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>We need boring tech (again)</title>
       <link>http://200sc.dev/posts/ai-nov-2026/</link>

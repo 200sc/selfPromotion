@@ -125,6 +125,19 @@
 
 <article class="first-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">The value of passion
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>The value of passion LLMs grant us the ability to do things we’ve always wanted to do. If you always wanted to write an album but you never had the time to do it, then an ad for Suno, offering to turn your ideas into songs instantly, sounds perfect. You can describe the lyrics, say it should sound like The Strokes, and after a brief time you’ll have your dream song. When you share your new song with friends, one of them might ask: “Is this AI?”.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-12-15 07:00:00 -0600 CST'>December 15, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to The value of passion" href="http://200sc.dev/posts/ai-dec-2026/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">We need boring tech (again)
     </h2>
   </header>
